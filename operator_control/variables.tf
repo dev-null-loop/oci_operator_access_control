@@ -49,6 +49,12 @@ variable "number_of_approvers" {
   default     = null
 }
 
+variable "notification_topic_id" {
+  description = "(Optional) (Updatable) The OCID of the notification topic for this operator control."
+  type        = string
+  default     = null
+}
+
 variable "operator_control_name" {
   description = "(Required) (Updatable) Name of the operator control."
   type        = string

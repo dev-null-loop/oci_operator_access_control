@@ -32,3 +32,8 @@ output "last_modified_info" {
   description = "Description associated with the latest modification of the operator control."
   value       = oci_operator_access_control_operator_control.this.last_modified_info
 }
+
+output "notification_topic_id" {
+  description = "The notification topic associated with the operator control."
+  value       = oci_operator_access_control_operator_control.this.notification_topic_id
+}

@@ -9,6 +9,7 @@ resource "oci_operator_access_control_operator_control" "this" {
   description                 = var.description
   email_id_list               = var.email_id_list
   freeform_tags               = var.freeform_tags
+  notification_topic_id       = var.notification_topic_id
   number_of_approvers         = var.number_of_approvers
   pre_approved_op_action_list = var.pre_approved_op_action_list
   system_message              = var.system_message
